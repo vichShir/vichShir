@@ -1,7 +1,7 @@
 
 # Hi 👋 I'm vichShir
 
-## 🎓 I'm Research Intern at IBM and MSc Student at IME-USP
+## 🎓 I'm AI Researcher at PUC-Behring AI Institute and PhD Student at PUC-Rio
 - 🌱 I’m currently learning Deep Learning with PyTorch
 - 🧰 Main Tools: Python, Pandas, Numpy, Pytorch
 - 🎸 Fun Fact: I like to play bass guitar and I've developed some [2D mobile games](https://play.google.com/store/apps/developer?id=Krabify+Game+Studios&hl=pt_BR&gl=US) for Android
